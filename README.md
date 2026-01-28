@@ -13,4 +13,3 @@ Examples of how to use the project
 exe Authors
 
 - Alex
-- 
